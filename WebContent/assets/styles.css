@@ -1,0 +1,22 @@
+.bg-soft{
+  min-height:100vh;
+  background:
+    radial-gradient(900px 400px at 10% 10%, rgba(13,110,253,.18), transparent 60%),
+    radial-gradient(800px 400px at 90% 0%, rgba(111,66,193,.16), transparent 55%),
+    linear-gradient(135deg, #f6f8ff 0%, #eef2ff 35%, #f8fbff 70%, #ffffff 100%);
+}
+
+.card-soft{
+  border:0;
+  border-radius:18px;
+  background:rgba(255,255,255,.9);
+  box-shadow:0 12px 30px rgba(0,0,0,.08);
+}
+
+.table-hover tbody tr:hover{
+  background:rgba(13,110,253,.06);
+}
+
+.btn, .form-control{
+  border-radius:12px;
+}
